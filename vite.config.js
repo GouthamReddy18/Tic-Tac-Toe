@@ -6,5 +6,5 @@ export default defineConfig({
   plugins: [react()],
   // IMPORTANT: Replace 'tic_tac_toe' with your EXACT repository name from GitHub
   // If your repo is named "my-game", this should be base: "/my-game/"
-  base: "/tic_tac_toe/", 
+  base: "/Tic_Tac_Toe/", 
 })
